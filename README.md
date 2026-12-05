@@ -117,6 +117,7 @@
 | [0049-group-anagrams](https://github.com/amritpaxt/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/amritpaxt/leetcode-solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/amritpaxt/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0057-insert-interval](https://github.com/amritpaxt/leetcode-solutions/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/amritpaxt/leetcode-solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/amritpaxt/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/amritpaxt/leetcode-solutions/tree/master/0078-subsets) |
