@@ -154,6 +154,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/amritpaxt/leetcode-solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1929-concatenation-of-array](https://github.com/amritpaxt/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/amritpaxt/leetcode-solutions/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/amritpaxt/leetcode-solutions/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/amritpaxt/leetcode-solutions/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/amritpaxt/leetcode-solutions/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -356,6 +357,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/amritpaxt/leetcode-solutions/tree/master/1559-detect-cycles-in-2d-grid) |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/amritpaxt/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Search Tree
 |  |
@@ -438,6 +440,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/amritpaxt/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Bidirectional Search
 |  |
@@ -488,4 +491,16 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/amritpaxt/leetcode-solutions/tree/master/0069-sqrtx) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
