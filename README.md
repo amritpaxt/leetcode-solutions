@@ -83,6 +83,7 @@
 | [0202-happy-number](https://github.com/amritpaxt/leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/amritpaxt/leetcode-solutions/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/amritpaxt/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/amritpaxt/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/amritpaxt/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/amritpaxt/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1266-minimum-time-visiting-all-points](https://github.com/amritpaxt/leetcode-solutions/tree/master/1266-minimum-time-visiting-all-points) |
@@ -275,6 +276,7 @@
 | [0260-single-number-iii](https://github.com/amritpaxt/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/amritpaxt/leetcode-solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/amritpaxt/leetcode-solutions/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/amritpaxt/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/amritpaxt/leetcode-solutions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1610-xor-operation-in-an-array](https://github.com/amritpaxt/leetcode-solutions/tree/master/1610-xor-operation-in-an-array) |
 ## Sorting
@@ -363,6 +365,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/amritpaxt/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/amritpaxt/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1382-balance-a-binary-search-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/amritpaxt/leetcode-solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2097-valid-arrangement-of-pairs](https://github.com/amritpaxt/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -412,6 +415,7 @@
 | [0100-same-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/amritpaxt/leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/amritpaxt/leetcode-solutions/tree/master/0127-word-ladder) |
+| [0672-bulb-switcher-ii](https://github.com/amritpaxt/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/amritpaxt/leetcode-solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2685-count-the-number-of-complete-components](https://github.com/amritpaxt/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
 ## Heap (Priority Queue)
