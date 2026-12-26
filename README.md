@@ -169,6 +169,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/amritpaxt/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3488-closest-equal-element-queries](https://github.com/amritpaxt/leetcode-solutions/tree/master/3488-closest-equal-element-queries) |
 | [3665-twisted-mirror-path-count](https://github.com/amritpaxt/leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
+| [3842-toggle-light-bulbs](https://github.com/amritpaxt/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -206,6 +207,7 @@
 | [2784-check-if-array-is-good](https://github.com/amritpaxt/leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [3488-closest-equal-element-queries](https://github.com/amritpaxt/leetcode-solutions/tree/master/3488-closest-equal-element-queries) |
 | [3713-longest-balanced-substring-i](https://github.com/amritpaxt/leetcode-solutions/tree/master/3713-longest-balanced-substring-i) |
+| [3842-toggle-light-bulbs](https://github.com/amritpaxt/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -298,6 +300,7 @@
 | [2747-count-zero-request-servers](https://github.com/amritpaxt/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/amritpaxt/leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/amritpaxt/leetcode-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3842-toggle-light-bulbs](https://github.com/amritpaxt/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -403,6 +406,7 @@
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/amritpaxt/leetcode-solutions/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1929-concatenation-of-array](https://github.com/amritpaxt/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2069-walking-robot-simulation-ii](https://github.com/amritpaxt/leetcode-solutions/tree/master/2069-walking-robot-simulation-ii) |
+| [3842-toggle-light-bulbs](https://github.com/amritpaxt/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
